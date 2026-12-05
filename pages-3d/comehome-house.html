@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>razla.net</title>
+  <meta name="author" content="Razla">
+  <meta name="description" content="My personal website/porfolio. I draw, animate, 3D model, along with doing any other hobby that piques my interest.">
+  <meta name="keywords" content="art, animation, artist, portfolio">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/webp" href="images/favicon.webp">
+  <link href="../css/style.css" rel="stylesheet" type="text/css" media="all">
+  <link href="../css/stash-art.css" rel="stylesheet" type="text/css" media="all">
+  <link href="../css/art.css" rel="stylesheet" type="text/css" media="all">
+  <link href="../css/3d-models.css" rel="stylesheet" type="text/css" media="all">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="https://www.w3schools.com/lib/w3data.js"></script>
+  <script src="../js/burger-menu.js"></script>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
+</head>
+<body>
+  <header class="green-box header">
+    <div class="left-side">
+      <a class="link-button" href="../stash-3d.html">3D Stash</a>
+    </div>
+    <div class="right-side">
+      <a class="link-button" href="../credits.html">Credits</a>
+    </div>
+  </header>
+  <main>
+      <div class="art-info center-text">
+        <h2>"House"</h2>
+        <p>A 3D model of a house for the short film I'm currently working on titled "Come home."'</p>
+        <div class="date-prog-sec header">
+              <div class="left-side">
+                  <img class="program-logo" src="../images/programs/blender.webp" alt="made in blender.">
+              </div>
+              <div class="date-box right-side">
+                  <p class="art_date">07/May/2026</p>
+              </div>
+          </div>
+      </div>
+      <div class="centered-div art-frame" style="height: 1500px;">
+        <model-viewer alt="Neil Armstrong's Spacesuit from the Smithsonian Digitization Programs Office and National Air and Space Museum" src="3d-models/comehome-house.glb" ar environment-image="https://modelviewer.dev/shared-assets/environments/moon_1k.hdr" poster="https://modelviewer.dev/shared-assets/models/NeilArmstrong.webp" shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+      </div>
+  </main>
+  <footer>
+    <div w3-include-html="../reusables/copyright.html" id="copyright-notice"></div>
+  </footer>
+
+  <script>
+  w3IncludeHTML();
+  </script>
+
+</body>
+</html>
